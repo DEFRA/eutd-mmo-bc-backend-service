@@ -1,7 +1,7 @@
 {
-  "name": "cdp-node-backend-template",
-  "version": "0.1.0",
-  "description": "CDP Node.js Backend Template",
+  "name": "eutd-mmo-bc-backend-service",
+  "version": "0.0.0",
+  "description": "eutd-mmo-bc-backend-service",
   "main": "src/index.js",
   "type": "module",
   "engines": {

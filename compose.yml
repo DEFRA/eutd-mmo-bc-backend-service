@@ -39,7 +39,7 @@ services:
 
   ################################################################################
 
-  cdp-node-backend-template:
+  eutd-mmo-bc-backend-service:
     build:
       context: .
       target: development
